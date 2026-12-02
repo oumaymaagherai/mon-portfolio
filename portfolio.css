@@ -1,0 +1,283 @@
+body{
+    font-size: larger;
+}
+
+
+.header{
+    display: flex;
+    gap:10px;
+    justify-content: center;
+    background-color: rgb(6, 73, 161) ;
+    padding: 20px;
+    position: fixed; 
+    top:0; 
+    left:0px ; 
+    width: 100%;
+    z-index: 1000;
+
+
+
+}
+
+
+.NavBarLien{
+    text-decoration: none;
+    padding:5px 10px 5px 10px; 
+    border-radius: 10px;
+    color:rgb(252, 252, 252); 
+    padding: 10px;
+    
+}
+
+
+li{
+     list-style: none;
+}
+
+
+
+.NavBarLien:hover{
+    font-weight: bold;
+    color:white
+}
+
+
+.picture{
+    display: block;
+    height: 200px;
+    border-radius: 50%;
+    align-self: center;
+    border:1px #f0f0ee solid;
+
+}
+
+
+#Accueil{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 140px;
+    animation: apparition 3s ease ;
+
+}
+
+
+.description{
+    padding-top: 30px;
+    text-align:center ; 
+    margin: 10px 200px 10px 200px;
+    font-size:large;
+}
+
+
+.information{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-top: 30px;
+
+}
+
+
+.linkdln{
+    height: 20px;
+
+}
+
+a{
+    text-decoration: none;
+    color : black ; 
+    
+}
+
+.contactInfo{
+    padding: 10px;
+    background-color: rgb(141, 93, 21);
+    color:aliceblue;
+    border-radius:10px; 
+}
+
+
+.contactInfo:hover{
+    font-weight: bold;
+}
+
+
+
+#Formations{
+    display: flex;
+    flex-direction: column;   
+    
+}
+
+.sep{
+    margin: 40px 20% 0px 20%; 
+    background-color:rgb(110, 68, 5); 
+    height: 1px;
+}
+
+h2{
+    color :rgb(6, 73, 161); 
+    margin-left: 240px;
+    margin-top: 50px;
+    font-style: italic;
+    text-decoration: underline;
+    text-decoration-color: rgb(110, 68, 5);
+    text-decoration-thickness: 2px;
+
+
+
+}
+
+
+.formationdetails{
+    margin-left: 20%;
+    border-left: 2px rgb(110, 68, 5) solid;
+    padding-left: 20px;
+    margin-bottom: 15px;
+        animation: slideRight 2s ease;
+
+ 
+}
+
+
+.formationTitre{
+        font-style: italic;
+        color :rgb(6, 73, 161); 
+        font-weight: bold;
+}
+
+
+
+.projets-container{
+    display: flex;
+    gap: 10px; 
+    margin: 0px 50px 0px 50px;
+}
+
+
+.projet{
+    border-radius: 10px;
+    padding: 30px;
+    width: 30%;
+    height: 200px;
+    text-align: center;
+    animation: apparition 3s ease ;
+    background-color: #f5f0e8;
+     transition: 0.3s;
+
+}
+
+
+.projet:hover{
+       transform: translateY(-8px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+h3{
+    color : rgb(110, 68, 5); 
+    border-bottom: 3px  rgb(110, 68, 5)solid;
+}
+
+
+
+
+@keyframes apparition {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+@keyframes slideRight {
+    0% {
+        transform: translateX(-300px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+
+
+
+#Competences {
+    padding: 30px;
+}
+
+.competences-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;   /*flex-wrap permet aux éléments de passer automatiquement à la ligne lorsque l'espace disponible est insuffisant.*/
+    gap: 20px;
+    text-align: center;
+}
+
+.competence {
+    width: 250px;
+    padding: 20px;
+    background-color: #f0f0ee;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+
+
+.competence:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+
+
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+    text-align: center;
+    
+}
+
+.contact-item {
+    background-color: #f0f0ee;
+    padding: 20px;
+    width: 220px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.contact-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+
+.contact-item a {
+    color: rgb(110, 68, 5);
+    text-decoration: none;
+}
+
+
+.contact_p{
+    padding-left: 220px;
+}
